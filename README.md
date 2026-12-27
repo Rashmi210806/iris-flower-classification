@@ -92,6 +92,9 @@ Petal measurements contributed most to the model's predictions.
 The complete implementation and evaluation are available in the Jupyter Notebook:
 
 **Google Colab:** https://colab.research.google.com/drive/1jge7MbXJCUVT3iurFzMJAxRZqdvApKoF?usp=sharing
+## Model Comparison Screenshot
+
+![Model Comparison](iris_model_comparison.png)
 
 ## Conclusion
 
